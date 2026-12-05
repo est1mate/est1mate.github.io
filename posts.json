@@ -27,6 +27,13 @@
   "description": "Walkthrough of devirtualizing the VM and analyzing BattlEye's BEdaisy.sys kernel driver",
   "tags": ["reverse-engineering", "battleye", "devirtualization", "windows-internals"]
 },
+{
+  "slug": "byfron",
+  "title": "Byfron anti-tamper lightweight analysis",
+  "date": "2026-12-5",
+  "description": "Analyzing Roblox's anti tamper system",
+  "tags": ["reverse-engineering", "roblox", "byfron", "hyperion", "windows-internals"]
+},
   {
     "slug": "vgk",
     "title": "Riot Vanguard (vgk.sys): packer, virtualizer and hook analysis",
