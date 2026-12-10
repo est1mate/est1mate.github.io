@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>est1mate | research</title>
+  <title>est1mate</title>
   <meta name="description" content="Reverse engineering and Windows internals by est1mate." />
-  <meta name="theme-color" content="#111519" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%23111519'/%3E%3Crect x='8' y='8' width='16' height='16' fill='%23e3ef55'/%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#0c0a0a" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%230c0a0a'/%3E%3Crect x='8' y='8' width='16' height='16' fill='%23c41e1e'/%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -125,7 +125,7 @@
     const yearOf = d => (String(d).match(/\d{4}/) || ['Other'])[0];
 
     async function renderHome(tag) {
-      document.title = tag ? `${tag} | est1mate` : 'est1mate | research';
+      document.title = tag ? `${tag} | est1mate` : 'est1mate';
       progress.style.opacity = 0;
 
       let posts = [...await loadIndex()].sort((a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
@@ -155,7 +155,7 @@
 
       app.innerHTML = `
         <section class="hero">
-          <h1>Reverse engineering, Windows internals, security research.</h1>
+          <h1>Reverse engineering, Windows internals, security.</h1>
           <p>Writeups on how things actually work once you take the cover off.</p>
         </section>
         ${tag ? `<div class="filter-note">Showing posts tagged <strong>${esc(tag)}</strong> <a href="#">Show all</a></div>` : ''}
@@ -193,28 +193,28 @@
                 darkMode: true,
                 fontFamily: MONO,
                 fontSize: '14px',
-                background: '#161b20',
-                primaryColor: '#1b2127',
-                primaryTextColor: '#e8ebe6',
-                primaryBorderColor: '#4a5560',
-                lineColor: '#9aa5ae',
-                secondaryColor: '#e3ef55',
-                tertiaryColor: '#161b20',
-                mainBkg: '#1b2127',
-                nodeBorder: '#4a5560',
-                clusterBkg: '#111519',
-                clusterBorder: '#4a5560',
-                edgeLabelBackground: '#161b20',
-                textColor: '#e8ebe6',
-                noteBkgColor: '#e3ef55',
-                noteTextColor: '#14181d',
-                noteBorderColor: '#e3ef55',
-                actorBkg: '#1b2127',
-                actorBorder: '#4a5560',
-                actorTextColor: '#e8ebe6',
-                actorLineColor: '#9aa5ae',
-                signalColor: '#9aa5ae',
-                signalTextColor: '#e8ebe6'
+                background: '#120e0e',
+                primaryColor: '#1a1212',
+                primaryTextColor: '#e8e8e8',
+                primaryBorderColor: '#5a3a3a',
+                lineColor: '#a0a0a0',
+                secondaryColor: '#c41e1e',
+                tertiaryColor: '#120e0e',
+                mainBkg: '#1a1212',
+                nodeBorder: '#5a3a3a',
+                clusterBkg: '#0c0a0a',
+                clusterBorder: '#5a3a3a',
+                edgeLabelBackground: '#141010',
+                textColor: '#e8e8e8',
+                noteBkgColor: '#c41e1e',
+                noteTextColor: '#f5f5f5',
+                noteBorderColor: '#c41e1e',
+                actorBkg: '#1a1212',
+                actorBorder: '#5a3a3a',
+                actorTextColor: '#e8e8e8',
+                actorLineColor: '#a0a0a0',
+                signalColor: '#a0a0a0',
+                signalTextColor: '#e8e8e8'
               },
               flowchart: { curve: 'basis', padding: 20, useMaxWidth: true, htmlLabels: true, wrappingWidth: 560 },
               sequence: { useMaxWidth: true },
